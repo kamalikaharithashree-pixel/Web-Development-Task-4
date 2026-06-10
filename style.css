@@ -1,0 +1,40 @@
+body {
+    font-family: Arial, sans-serif;
+    background: #fbf5ee; /* Creamy Sand Background */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+}
+.card {
+    background: #1c4532; /* Your Deep Green Card */
+    color: #ffffff;      /* This changes all dashboard text to white! */
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.15);
+    text-align: center;
+    width: 300px;
+}
+.search input {
+    padding: 10px;
+    width: 60%;
+    border: 1px solid #e2dcd5;
+    border-radius: 6px;
+    outline: none;
+    color: #050505;      /* Keeps the text you type inside the box black */
+}
+.search button {
+    padding: 10px 14px;
+    background: #e4a17d; /* Your Vibrant Orange Search Button */
+    color: rgb(14, 13, 13);        /* White text inside the button */
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-weight: bold;
+}
+.search button:hover {
+    background: #c96767; /* Slightly darker orange when hovered */
+}
+.error { color: #ff8787; font-size: 14px; } /* Lighter red for dark background */
+.hidden { display: none; }
